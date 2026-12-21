@@ -93,10 +93,8 @@ def years_from_entries(entries: list[dict]) -> tuple[int, int]:
         years.extend(int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", raw))
     return (min(years), max(years)) if years else (0, 0)
 
-
-def filter_entries(entries: list[dict], exclude_tags: set[str]) -> list[dict]:
-    return [e for e in entries if not (set(e.get("tags", [])) & exclude_tags)]
-
+def filter_entries(entries: list[dict] | None, exclude_tags: set[str]) -> list[dict]:
+    return [e for e in (entries or []) if not (set(e.get("tags", [])) & exclude_tags)]
 
 def apply_rule(entries: list[dict], rule: dict | None, exclude_tags: set[str]) -> list[dict]:
     filtered = filter_entries(entries, exclude_tags)

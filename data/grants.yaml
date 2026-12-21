@@ -1,9 +1,8 @@
 awarded:
-awarded:
   - id: grant-awarded-geosois
     period: "2027–2030"
     text: "**Assessment of social cohesion of neighbourhoods, districts and regions: A German information system for integrating geo-social data in urban decision making – GEO-S(O)IS**, German Research Foundation (DFG), LIS programme (DU 2726/1-1, Project No. 596962345; IOER share incl. 22% overhead), with Goebel, J. (DIW Berlin) and Sauzet, O. (Bielefeld University)"
-    amount: "€882,064 (€1,286,152 total consortium grant)"
+    amount: "€882,064"
     status: awarded
   - id: grant-awarded-0
     period: 2024–2025
