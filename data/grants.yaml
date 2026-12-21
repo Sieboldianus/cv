@@ -1,4 +1,10 @@
 awarded:
+awarded:
+  - id: grant-awarded-geosois
+    period: "2027–2030"
+    text: "**Assessment of social cohesion of neighbourhoods, districts and regions: A German information system for integrating geo-social data in urban decision making – GEO-S(O)IS**, German Research Foundation (DFG), LIS programme (DU 2726/1-1, Project No. 596962345; IOER share incl. 22% overhead), with Goebel, J. (DIW Berlin) and Sauzet, O. (Bielefeld University)"
+    amount: "€882,064 (€1,286,152 total consortium grant)"
+    status: awarded
   - id: grant-awarded-0
     period: 2024–2025
     text: "**Education and training materials for integrating NFDI Land GBIF and IOER Monitor data**. URL: [training.fdz.ioer.info](https://training.fdz.ioer.info), NFDI4Biodiversity funding phase II, Applicants: Syrbe, R.-U., Dworczyk, C. A., Krüger, T., Dunkel, A., Behnisch, M. (IOER)"
@@ -29,13 +35,6 @@ awarded:
     tags:
       - awarded
 submitted:
-  - id: grant-pending-0
-    period: "2026"
-    text: "“Assessment of social cohesion of neighbourhoods, districts and regions: A German information system for integrating geo-social data in urban decision making – GEO-S(O)IS”, DFG Antrag im Förderprogramm “Wissenschaftliche Literaturversorgungs- und Informationssysteme” (LIS), Jan Goebel (DIW), Alexander Dunkel (IOER FB T & FDZ), Odile Sauzet (Universität Bielefeld, Statistics and Data Analysis)"
-    amount: €1,286,152
-    status: submitted
-    tags:
-      - submitted
 declined:
   - id: grant-declined-0
     period: "2023"
